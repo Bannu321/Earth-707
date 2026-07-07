@@ -2,12 +2,12 @@ import React, { useState, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import shutterSound from '../../assets/camera-shutter.mp3';
-import photo1 from '../../assets/first meet.jpeg';
+import photo1 from '../../assets/first-meet.jpeg';
 import hackathonPic from '../../assets/Hackathon.jpg';
 import conferencePic from '../../assets/DICCT.jpeg';
 import CTFwinPic from '../../assets/Awards.jpg';
-import VITOPIAPic from '../../assets/having fun.jpeg';
-import funPic from '../../assets/fun chill.jpeg';
+import VITOPIAPic from '../../assets/having-fun.jpeg';
+import funPic from '../../assets/fun-chill.jpeg';
 import mjolnirCursor from '../../assets/mjolnir-cursor.png';
 
 // 1. We added the 'caption' property to each photo object
